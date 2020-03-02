@@ -5,3 +5,4 @@
 3. `cono 500,1; pulse the "joss here" flop`: Pointed out by Daniel Bridgham.
 4. Red/green output: Most, if not all, modern terminal emulators support colors.
 5. Bootstraps.  Normally there is a paper tape bootstrap at location 20.  This is used to read in a paper tape with DECDMP, which can load and run files off a DECtape.  When running JOSS, you first end up in DDT and type BEGIN$G to start.
+6. There is a macro called TSX which expands to PUSHJ P,.  TSX is an IBM 704 instruction.
